@@ -5,6 +5,6 @@
 @media(max-width:800px){.navlinks{display:none}.search{width:130px}.hero{grid-template-columns:1fr;margin-top:18px}.hero-copy{padding:48px 35px 0}.hero-image{padding:0 20px 15px}.hero-image img{width:100%;max-width:460px}.trust{grid-template-columns:1fr;gap:10px;margin-bottom:55px}.products{grid-template-columns:repeat(2,1fr)}.product-photo{height:220px}.about{gap:25px}.banner{padding:32px;align-items:flex-start;flex-direction:column}.footrow{flex-direction:column}}
 @media(max-width:520px){.wrap{width:calc(100% - 28px)}.nav{height:68px}.logo{font-size:21px}.search{display:none}.hero h1{font-size:47px}.hero-copy{padding:42px 25px 0}.products{grid-template-columns:1fr}.product-photo{height:260px}.section-head{align-items:flex-start;flex-direction:column;gap:10px}.section-head h2{font-size:29px}.about{grid-template-columns:1fr}.about-art{min-height:230px}.about h2{font-size:31px}.footlinks{flex-wrap:wrap}}
 @media(max-width:700px){
-  .hero{height:520px;margin-bottom:55px}
-  .hero-banner{width:100%;height:100%;object-fit:cover;object-position:25% center}
+  .hero{height:auto;margin-bottom:55px}
+  .hero-banner{width:100%;height:auto;object-fit:contain;object-position:center}
 }
